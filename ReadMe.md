@@ -6,6 +6,8 @@ Profissional em transição para **Ciência de Dados**, com formação sólida e
 
 Sou apaixonado por transformar dados em insights acionáveis e criar soluções que impactam positivamente os negócios.
 
+📍 Mataraca, Paraíba — buscando oportunidades remotas em Dados e IA.
+
 ---
 
 ## 🚀 Foco Atual
@@ -13,7 +15,7 @@ Sou apaixonado por transformar dados em insights acionáveis e criar soluções 
 - 📊 **Análise de Dados** e Business Intelligence
 - 🤖 **Machine Learning** e Modelos Preditivos
 - 🐍 **Python**, SQL e Big Data
-- 📈 **Visualização de Dados** com /
+- 📈 **Visualização de Dados** com Matplotlib, Seaborn e Power BI
 - 💡 **Data Storytelling** e Comunicação de Dados
 
 ---
@@ -32,7 +34,7 @@ Sou apaixonado por transformar dados em insights acionáveis e criar soluções 
 Busco oportunidades na área de **Ciência de Dados** para:
 - Aplicar técnicas avançadas de análise e machine learning em problemas reais
 - Gerar insights acionáveis que direcionem decisões estratégicas
-- Desenvolver modelos preditivos que agregem valor aos negócios
+- Desenvolver modelos preditivos que agreguem valor aos negócios
 - Contribuir para a transformação digital das organizações
 
 ---
@@ -48,6 +50,7 @@ Busco oportunidades na área de **Ciência de Dados** para:
 ### Análise & Visualização
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ### Ferramentas & Plataformas
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -65,11 +68,9 @@ Busco oportunidades na área de **Ciência de Dados** para:
 
 ## 📚 Projetos em Destaque
 
-Consulte meus repositórios para conhecer meus projetos em:
-- 📊 Análise e Ciência de Dados
-- 🤖 Machine Learning
-- 💻 Desenvolvimento Full-Stack
-- 📈 Business Intelligence
+- 📊 [meu-dataset-gatos-caes](https://github.com/williamagaly/meu-dataset-gatos-caes) — Dataset com 500 imagens de gatos e 500 de cães para treino de modelos de IA (curso DIO / BairesDev).
+- 🐘 [postgresql-article-project](https://github.com/williamagaly/postgresql-article-project) — Artigo sobre PostgreSQL para profissionais de dados, cobrindo DDL, DML, DCL e DQL, com exemplos de código.
+- 💻 [projeto-senai](https://github.com/williamagaly/projeto-senai) — Site de jogos LH Games com login, cadastro e produtos, feito com HTML, CSS, JavaScript, PHP e MySQL.
 
 ---
 
